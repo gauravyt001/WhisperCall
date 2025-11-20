@@ -1,0 +1,7 @@
+{
+  "name": "WhisperCall",
+  "description": "A minimalistic, secure, iOS-styled voice calling application using WebRTC for high-quality real-time audio rooms.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

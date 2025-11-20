@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>WhisperCall</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
+            },
+            colors: {
+              ios: {
+                blue: '#007AFF',
+                green: '#34C759',
+                red: '#FF3B30',
+                gray: '#8E8E93',
+                light: '#F2F2F7',
+                dark: '#1C1C1E',
+                bgLight: '#FFFFFF',
+                bgDark: '#000000',
+              }
+            },
+            boxShadow: {
+              'ios-soft': '0 4px 12px rgba(0, 0, 0, 0.08)',
+              'ios-button': '0 2px 6px rgba(0, 0, 0, 0.1)',
+            }
+          },
+        },
+      }
+    </script>
+    <!-- PeerJS for WebRTC Signaling abstraction -->
+    <script src="https://unpkg.com/peerjs@1.5.2/dist/peerjs.min.js"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-ios-light dark:bg-ios-bgDark text-slate-900 dark:text-white transition-colors duration-300 ease-in-out antialiased selection:bg-ios-blue selection:text-white overflow-hidden fixed inset-0">
+    <div id="root" class="h-full w-full flex flex-col"></div>
+  </body>
+</html>
